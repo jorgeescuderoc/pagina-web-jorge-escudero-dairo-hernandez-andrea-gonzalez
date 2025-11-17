@@ -1,0 +1,206 @@
+/* =======================================================
+   ESTILOS GENERALES
+   ======================================================= */
+
+body {
+    margin: 0;
+    font-family: 'Arial', sans-serif;
+    background-color: #000;
+    color: #fff;
+}
+
+header {
+    display: flex;
+    align-items: center;
+    padding: 20px;
+    justify-content: space-between;
+}
+
+header img {
+    width: 150px;
+}
+
+.top-info {
+    font-size: 14px;
+    max-width: 300px;
+    line-height: 1.4;
+}
+
+.search-cart {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.search-cart input {
+    padding: 10px;
+    width: 180px;
+    border: none;
+}
+
+.search-cart button {
+    padding: 10px 15px;
+    background-color: #fff;
+    border: none;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+/* =======================================================
+   MENÚ SUPERIOR
+   ======================================================= */
+
+nav {
+    background-color: #a0811c;
+    display: flex;
+    justify-content: center;
+    padding: 12px 0;
+    border-radius: 25px;
+    margin: 20px auto;
+    width: 70%;
+    font-size: 18px;
+}
+
+nav a {
+    color: #fff;
+    text-decoration: none;
+    font-weight: bold;
+    padding: 10px 30px;
+}
+
+nav .activo {
+    color: #000;
+    background-color: #fff;
+    border-radius: 20px;
+}
+
+/* =======================================================
+   TÍTULOS
+   ======================================================= */
+
+h2 {
+    text-align: center;
+    margin-top: 20px;
+    font-size: 28px;
+}
+
+/* =======================================================
+   SECCIÓN DE CATEGORÍAS DEL INICIO
+   ======================================================= */
+
+.categorias {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 40px;
+    margin-top: 40px;
+    padding: 20px;
+}
+
+/* Cada categoría (Hombre / Mujer / Niños) */
+.categoria-item {
+    text-align: center;
+    font-weight: bold;
+}
+
+/* Imágenes grandes con brillo */
+.categoria-item img {
+    width: 260px;
+    height: 260px;
+    object-fit: cover;
+    border-radius: 30px;
+    box-shadow: 0 0 25px rgba(255, 255, 255, 0.35);
+    margin-bottom: 15px;
+}
+
+/* Texto debajo */
+.categoria-item p {
+    font-size: 18px;
+    margin-bottom: 10px;
+    letter-spacing: 1px;
+}
+
+/* Botón ingresar */
+.btn-comprar {
+    background-color: #a0811c;
+    color: #000;
+    padding: 10px 25px;
+    border: none;
+    border-radius: 20px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: background 0.3s ease;
+}
+
+.btn-comprar:hover {
+    background-color: #d4b74a;
+}
+
+/* =======================================================
+   PÁGINA DE HOMBRES: ORGANIZACIÓN DE PRODUCTOS
+   ======================================================= */
+
+.producto {
+    width: 260px;
+    padding: 15px;
+    border-radius: 25px;
+    background: linear-gradient(to bottom, #111, #1a1a1a);
+    box-shadow: 0px 0px 25px rgba(255, 255, 255, 0.15);
+    text-align: center;
+    transition: transform 0.3s ease;
+}
+
+.producto:hover {
+    transform: translateY(-5px);
+}
+
+/* Imagen tipo catálogo */
+.producto img {
+    width: 100%;
+    height: 260px;
+    object-fit: cover;
+    border-radius: 20px;
+    box-shadow: 0px 0px 25px rgba(255, 255, 255, 0.30);
+}
+
+/* Texto del producto */
+.producto p {
+    font-size: 16px;
+    margin: 12px 0;
+    font-weight: bold;
+    letter-spacing: 0.5px;
+}
+
+/* Botón comprar */
+.btn-comprar {
+    background-color: #a0811c;
+    color: #000;
+    padding: 10px 25px;
+    border: none;
+    border-radius: 20px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: background 0.3s ease;
+}
+
+.btn-comprar:hover {
+    background-color: #d6ba33;
+}
+
+/* =======================================================
+   FOOTER
+   ======================================================= */
+
+footer {
+    text-align: center;
+    padding: 30px 0;
+    color: #bbb;
+    font-size: 13px;
+}
+
+footer a {
+    color: #a0811c;
+    margin: 0 10px;
+    text-decoration: none;
+}
